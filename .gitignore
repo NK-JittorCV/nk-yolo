@@ -182,3 +182,10 @@ ultralytics-pytorch/
 tmp
 
 logs
+
+# 本地 Jittor 源码副本（NMS 改动的真正实现在 third_party/jittor submodule 中）
+/jittor/
+
+# YOLO 训练/验证 run 输出目录
+/coco_train/
+/coco_pretrain/
